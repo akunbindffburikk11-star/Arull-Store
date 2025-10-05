@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SehatSantai - Blog Kesehatan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Header -->
+  <header class="bg-white shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-green-500 flex items-center justify-center text-white font-bold">SS</div>
+        <div>
+          <h1 class="text-xl font-bold">SehatSantai</h1>
+          <p class="text-xs text-gray-500">Tips & gaya hidup sehat untuk keseharian</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-4 text-sm text-gray-700">
+        <a href="#" class="hover:text-green-600">Home</a>
+        <a href="#categories" class="hover:text-green-600">Kategori</a>
+        <a href="#about" class="hover:text-green-600">Tentang</a>
+        <a href="#contact" class="hover:text-green-600">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-r from-green-50 to-white py-12">
+    <div class="max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">Belajar hidup sehat tanpa ribet</h2>
+        <p class="mt-4 text-gray-700">Artikel praktis, resep mudah, dan tips olahraga yang bisa kamu lakukan di rumah.</p>
+        <div class="mt-6 flex gap-3">
+          <a href="#posts" class="px-4 py-2 bg-green-600 text-white rounded shadow-sm text-sm">Baca Artikel</a>
+          <a href="#about" class="px-4 py-2 border rounded text-sm">Tentang Kami</a>
+        </div>
+      </div>
+      <div class="w-full h-48 md:h-56 rounded-lg bg-white shadow flex items-center justify-center">
+        <span class="text-gray-400 text-sm">[ Gambar hero di sini ]</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section id="categories" class="max-w-5xl mx-auto px-4 py-6">
+    <h3 class="text-lg font-semibold mb-3">Kategori Populer</h3>
+    <div class="flex gap-2 flex-wrap">
+      <span class="px-3 py-1 border rounded-full text-sm">Diet & Nutrisi</span>
+      <span class="px-3 py-1 border rounded-full text-sm">Olahraga</span>
+      <span class="px-3 py-1 border rounded-full text-sm">Gaya Hidup</span>
+      <span class="px-3 py-1 border rounded-full text-sm">Resep Sehat</span>
+      <span class="px-3 py-1 border rounded-full text-sm">Kesehatan Mental</span>
+    </div>
+  </section>
+
+  <!-- Posts -->
+  <section id="posts" class="max-w-5xl mx-auto px-4 py-8 grid md:grid-cols-3 gap-6">
+    <div class="md:col-span-2 space-y-4">
+      <article class="border rounded-md p-4 bg-white hover:shadow">
+        <div class="text-xs text-gray-500">Diet & Nutrisi • 2025-09-20</div>
+        <h4 class="mt-2 font-semibold text-lg">7 Cara Diet Alami Tanpa Obat-Obatan</h4>
+        <p class="mt-2 text-gray-600 text-sm">Langkah sederhana untuk menurunkan berat badan dengan aman.</p>
+      </article>
+
+      <article class="border rounded-md p-4 bg-white hover:shadow">
+        <div class="text-xs text-gray-500">Olahraga • 2025-09-15</div>
+        <h4 class="mt-2 font-semibold text-lg">10 Olahraga Ringan di Rumah</h4>
+        <p class="mt-2 text-gray-600 text-sm">Rangkaian gerakan ringan yang bisa dilakukan di ruang tamu.</p>
+      </article>
+
+      <article class="border rounded-md p-4 bg-white hover:shadow">
+        <div class="text-xs text-gray-500">Gaya Hidup • 2025-08-30</div>
+        <h4 class="mt-2 font-semibold text-lg">Manfaat Minum Air Hangat Setiap Pagi</h4>
+        <p class="mt-2 text-gray-600 text-sm">Kebiasaan sederhana yang berguna untuk pencernaan dan metabolisme.</p>
+      </article>
+    </div>
+
+    <aside class="space-y-4">
+      <div class="p-4 bg-white border rounded">
+        <h5 class="font-semibold">Cari Artikel</h5>
+        <input placeholder="Cari..." class="mt-3 w-full border rounded px-3 py-2 text-sm" />
+      </div>
+      <div class="p-4 bg-white border rounded">
+        <h5 class="font-semibold">Newsletter</h5>
+        <p class="text-sm text-gray-600 mt-2">Dapatkan artikel baru tiap minggu.</p>
+        <div class="mt-3 flex gap-2">
+          <input placeholder="Email" class="flex-1 border rounded px-3 py-2 text-sm" />
+          <button class="px-3 py-2 bg-green-600 text-white rounded text-sm">Daftar</button>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t mt-12">
+    <div class="max-w-5xl mx-auto px-4 py-8 text-sm text-gray-600 flex flex-col md:flex-row justify-between">
+      <div>
+        <div class="font-semibold">SehatSantai</div>
+        <div class="mt-2">© 2025 SehatSantai. Semua hak cipta.</div>
+      </div>
+      <div class="mt-4 md:mt-0">
+        <a href="#" class="mr-4">Kebijakan Privasi</a>
+        <a href="#contact">Kontak</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
